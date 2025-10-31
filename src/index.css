@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+:root {
+  --font-sora: "Sora", sans-serif;
+  --font-code: "Source Code Pro", monospace;
+  --font-grotesk: "Space Grotesk", sans-serif;
+  color-scheme: dark;
+}
+
+* {
+  scroll-behavior: smooth
+}
+
+
+
+/* ---------------------------- */
+/* 🎨 THEME TOKENS (was theme.extend) */
+/* ---------------------------- */
+@theme {
+  /* Colors */
+  --color-1: #AC6AFF;
+  --color-2: #FFC876;
+  --color-3: #FF776F;
+  --color-4: #7ADB78;
+  --color-5: #858DFF;
+  --color-6: #FF98E2;
+
+  --stroke-1: #26242C;
+
+  --n-1: #FFFFFF;
+  --n-2: #CAC6DD;
+  --n-3: #ADA8C3;
+  --n-4: #757185;
+  --n-5: #3F3A52;
+  --n-6: #252134;
+  --n-7: #15131D;
+  --n-8: #0E0C15;
+  --n-9: #474060;
+  --n-10: #43435C;
+  --n-11: #1B1B2E;
+  --n-12: #2E2A41;
+  --n-13: #6C7275;
+
+  /* Fonts */
+  --font-sans: var(--font-sora), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: var(--font-code);
+  --font-grotesk: var(--font-grotesk);
+
+  /* Letter spacing */
+  --tracking-tagline: .15em;
+
+  /* Spacing */
+  --spacing-0\.25: 0.0625rem;
+  --spacing-7\.5: 1.875rem;
+  --spacing-15: 3.75rem;
+
+  /* Opacity */
+  --opacity-15: .15;
+
+  /* Transitions */
+  --duration-default: 200ms;
+  --easing-default: linear;
+
+  /* Z-index */
+  --z-1: 1;
+  --z-2: 2;
+  --z-3: 3;
+  --z-4: 4;
+  --z-5: 5;
+
+  /* Borders */
+  --border-width-default: 0.0625rem;
+
+  /* Backgrounds */
+  --bg-radial-gradient: radial-gradient(circle at center, #AC6AFF, #0E0C15);
+  --bg-conic-gradient: conic-gradient(from 225deg, #FFC876, #79FFF7, #9F53FF, #FF98E2, #FFC876);
+
+}
+
+/* ---------------------------- */
+/* 🧩 COMPONENT-STYLE CLASSES   */
+/* ---------------------------- */
+
+.container {
+  max-width: 77.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+@media (min-width: 768px) {
+  .container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+@media (min-width: 1024px) {
+  .container {
+    padding-left: 3.75rem;
+    padding-right: 3.75rem;
+  }
+}
+@media (min-width: 1280px) {
+  .container {
+    max-width: 87.5rem;
+  }
+}
+
+.h1 {
+  font-weight: 600;
+  font-size: 2.5rem;
+  line-height: 3.25rem;
+}
+@media (min-width: 768px) {
+  .h1 {
+    font-size: 2.75rem;
+    line-height: 3.75rem;
+  }
+}
+@media (min-width: 1024px) {
+  .h1 {
+    font-size: 3.25rem;
+    line-height: 4.0625rem;
+  }
+}
+@media (min-width: 1280px) {
+  .h1 {
+    font-size: 3.75rem;
+    line-height: 4.5rem;
+  }
+}
+
+/* Heading variants */
+.h2 { font-size: 1.75rem; line-height: 2.5rem; }
+.h3 { font-size: 2rem; line-height: normal; }
+.h4 { font-size: 2rem; line-height: normal; }
+.h5 { font-size: 1.5rem; line-height: normal; }
+.h6 { font-weight: 600; font-size: 1.125rem; line-height: 2rem; }
+
+.body-1 {
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+@media (min-width: 768px) {
+  .body-1 {
+    font-size: 1rem;
+    line-height: 1.75rem;
+  }
+}
+@media (min-width: 1024px) {
+  .body-1 {
+    font-size: 1.25rem;
+    line-height: 2rem;
+  }
+}
+
+.body-2 {
+  font-weight: 300;
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+@media (min-width: 768px) {
+  .body-2 {
+    font-size: 1rem;
+  }
+}
+
+.caption {
+  font-size: 0.875rem;
+}
+.tagline {
+  font-family: var(--font-grotesk), sans-serif;
+  font-weight: 300;
+  font-size: 0.75rem;
+  letter-spacing: var(--tracking-tagline);
+  text-transform: uppercase;
+}
+.quote {
+  font-family: var(--font-code), sans-serif;
+  font-size: 1.125rem;
+  line-height: normal;
+}
+.button {
+  font-family: var(--font-code), sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ---------------------------- */
+/* ⚙️ CUSTOM UTILITIES          */
+/* ---------------------------- */
+
+@utility tap-highlight-color {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+
